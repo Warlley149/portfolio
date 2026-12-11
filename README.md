@@ -1,21 +1,21 @@
-# Portfolio de Warlley
+# Portfólio de Warlley Santos
 
-Este é um modelo simples de portfólio pessoal em HTML/CSS/JS.
+Portfólio profissional estático feito com HTML, CSS e JavaScript. Reúne perfil, formação, experiência, tecnologias, projetos públicos e contatos.
 
-- Abra `index.html` no navegador para visualizar.
-- Edite o conteúdo em `index.html`, as cores e layout em `styles.css` e comportamentos em `script.js`.
+## Visualizar localmente
 
-Sugestões:
-- Substitua a imagem de perfil por `assets/profile.jpg` (pasta `assets` não incluída).
-- Atualize a seção `Projetos` com links reais para seus repositórios.
+Abra `index.html` no navegador ou inicie um servidor estático na raiz do projeto:
 
-# Portfolio de Warlley
+```sh
+python -m http.server 8000
+```
 
-Este é um modelo simples de portfólio pessoal em HTML/CSS/JS.
+Depois, acesse `http://localhost:8000`.
 
-- Abra `index.html` no navegador para visualizar.
-- Edite o conteúdo em `index.html`, as cores e layout em `styles.css` e comportamentos em `script.js`.
+## Atualizar conteúdo
 
-Sugestões:
-- Substitua a imagem de perfil por `assets/profile.jpg` (pasta `assets` não incluída).
-- Atualize a seção `Projetos` com links reais para seus repositórios.
+- Edite o perfil, formação e projetos em `index.html`.
+- Ajuste o visual em `styles.css`.
+- Atualize as interações e o formulário de contato em `script.js`.
+
+O formulário abre uma mensagem no aplicativo de email do visitante; não há serviço de envio configurado.

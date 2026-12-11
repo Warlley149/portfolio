@@ -38,22 +38,28 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 
   // ==================== MOBILE MENU ====================
+  const setMenuOpen = (isOpen) => {
+    nav.classList.toggle('show', isOpen);
+    menuToggle.setAttribute('aria-expanded', String(isOpen));
+    menuToggle.setAttribute('aria-label', isOpen ? 'Fechar menu' : 'Abrir menu');
+  };
+
   menuToggle.addEventListener('click', (e) => {
     e.stopPropagation();
-    nav.classList.toggle('show');
+    setMenuOpen(!nav.classList.contains('show'));
   });
 
   // Fechar menu ao clicar num link
   nav.querySelectorAll('a').forEach(link => {
     link.addEventListener('click', () => {
-      nav.classList.remove('show');
+      setMenuOpen(false);
     });
   });
 
   // Fechar menu ao clicar fora
   document.addEventListener('click', (e) => {
     if (!e.target.closest('.header-inner')) {
-      nav.classList.remove('show');
+      setMenuOpen(false);
     }
   });
 
