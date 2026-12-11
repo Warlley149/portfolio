@@ -140,6 +140,16 @@ textarea:focus-visible {
   background: var(--surface-soft);
 }
 
+.theme-icon {
+  display: none;
+  flex: 0 0 auto;
+}
+
+.theme-toggle[data-theme="light"] .icon-moon,
+.theme-toggle[data-theme="dark"] .icon-sun {
+  display: block;
+}
+
 .hero {
   display: flex;
   min-height: min(740px, calc(100vh - 72px));

@@ -18,13 +18,16 @@ document.addEventListener('DOMContentLoaded', () => {
   const setTheme = (isDark) => {
     if (isDark) {
       document.body.classList.add('dark-mode');
-      themeToggle.textContent = '☀️';
       localStorage.setItem('theme', 'dark');
     } else {
       document.body.classList.remove('dark-mode');
-      themeToggle.textContent = '🌙';
       localStorage.setItem('theme', 'light');
     }
+
+    const nextThemeLabel = isDark ? 'Ativar tema claro' : 'Ativar tema escuro';
+    themeToggle.dataset.theme = isDark ? 'dark' : 'light';
+    themeToggle.setAttribute('aria-label', nextThemeLabel);
+    themeToggle.title = nextThemeLabel;
   };
 
   // Aplicar tema salvo ou preferência do sistema
